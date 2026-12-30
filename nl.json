@@ -1,0 +1,162 @@
+{
+  "taal": "nl",
+  "naam": "Crunch Brothers",
+  "domein": "crunchbrothers.nl",
+  "email": "info@crunchbrothers.nl",
+  "formulier_actie": "",
+  "seo": {
+    "titel": "Crunch Brothers: koek en pretzel laten crunchen",
+    "omschrijving": "Koek, pretzel, cacaomassa, toppings en bites laten crunchen tot brokken, crunch of kruim, met elke batch dezelfde korrel. Voor ijs, desserts en bakkerij. Ook kleine eerste oplages."
+  },
+  "nav": {
+    "werkwijze": "Hoe het gaat",
+    "vragen": "Vragen",
+    "contact": "Bellen of mailen"
+  },
+  "hero": {
+    "kop": "Jij het merk.\nWij het werk.",
+    "tekst": "Je hebt een idee voor een topping, een dessert of een crunch die mensen over hun ijs willen strooien. Wij breken koek en pretzel precies zo grof of fijn als jij wilt, batch na batch dezelfde korrel. Crunchen is ons vak.",
+    "knop": "Vraag een proefcrunch aan",
+    "stempel": "Koek\nPretzel\nCrunch"
+  },
+  "voor_wie": {
+    "kop": "Voor wie we dit doen",
+    "punten": [
+      {
+        "titel": "Je hebt een topping-idee",
+        "tekst": "Koekkruim voor over de yoghurt, pretzelcrunch voor op het ijs, een mix voor cheesecakebodems. Jij weet wat je wilt verkopen."
+      },
+      {
+        "titel": "Je levert aan horeca of winkels",
+        "tekst": "IJssalons, bakkers, dessertzaken of de supermarkt. Zij willen elke levering dezelfde crunch, en die krijg je van ons."
+      },
+      {
+        "titel": "Je wilt geen eigen breeklijn",
+        "tekst": "Geen machines kopen, geen ruimte huren, geen gedoe met voedselveiligheid. Dat is ons werk."
+      }
+    ]
+  },
+  "stappen": {
+    "kop": "Hoe het gaat",
+    "lijst": [
+      {
+        "titel": "Koffie",
+        "tekst": "We bellen of je komt langs. Je vertelt wat je wilt maken, voor wie en hoeveel je denkt te verkopen."
+      },
+      {
+        "titel": "Proefcrunch",
+        "tekst": "We breken jouw koek of pretzel op de grofheid die je zoekt, van grove brokken tot fijn kruim. Jij kijkt en proeft, wij passen aan tot het klopt."
+      },
+      {
+        "titel": "Verpakking",
+        "tekst": "Je crunch komt in bulk: zak, doos of big bag. Moet het in kleine zakjes of gemengd worden? Dat regelen we via vaste partners."
+      },
+      {
+        "titel": "Productie",
+        "tekst": "We crunchen je oplage en controleren elke batch op korrel, kleur en smaak."
+      },
+      {
+        "titel": "Op de pallet",
+        "tekst": "Naar je opslag, je fulfilmentpartner of direct naar de klant."
+      }
+    ]
+  },
+  "diensten": {
+    "kop": "Zo grof of fijn als jij wilt",
+    "lijst": [
+      {
+        "titel": "Brokken",
+        "tekst": "Grove stukken koek of pretzel die je ziet en voelt. Voor op ijs, bowls en desserts."
+      },
+      {
+        "titel": "Crunch",
+        "tekst": "Middelgroot, knapperig en gelijkmatig. Voor in cookies, chocolade, ijs of als topping."
+      },
+      {
+        "titel": "Kruim",
+        "tekst": "Fijn gemalen, voor taartbodems, coatings en paneer. Zonder stof, zonder grove brokken."
+      }
+    ]
+  },
+  "start": {
+    "kop": "Klein beginnen mag",
+    "tekst": "Je eerste oplage hoeft geen vrachtwagen vol te zijn. We spreken een minimale afname af die bij jouw start past, en groeien mee als het loopt.",
+    "minimaal": "vanaf 50 kilo per soort",
+    "certificering": "Alles wordt gemaakt bij een gecertificeerde productiepartner (FSSC 22000). Jij hoeft dus niet zelf gecertificeerd te zijn om in de winkel te liggen."
+  },
+  "vragen_kop": "Wat starters ons vragen",
+  "vragen": [
+    {
+      "vraag": "Wat kunnen jullie crunchen?",
+      "antwoord": "Koek, biscuit, wafel, pretzel, cacaomassa, chocolade, toppings en bites. Kort gezegd: alles wat droog en breekbaar is en kleiner moet. Twijfel je of jouw product kan? Stuur een zak op, dan maken we een proefcrunch."
+    },
+    {
+      "vraag": "Kunnen jullie pretzel crunchen?",
+      "antwoord": "Ja. We breken pretzels tot grove stukken of fijne crunch, met het zout er gewoon aan. Veel gebruikt in ijs, chocolade, cookies en als topping op desserts."
+    },
+    {
+      "vraag": "Breken jullie ook cacaomassa en chocolade?",
+      "antwoord": "Ja. We breken blokken cacaomassa of chocolade tot stukjes of chunks die makkelijker smelten, doseren of verwerken als inclusie in ijs en bakkerij."
+    },
+    {
+      "vraag": "Maken jullie toppings voor ijs en desserts?",
+      "antwoord": "Ja. Van koekkruim en pretzelcrunch tot een vaste korrel voor ijssalons en dessertzaken. Je kiest de grofheid, wij houden die elke batch gelijk."
+    },
+    {
+      "vraag": "Kunnen jullie bites kleiner maken?",
+      "antwoord": "Ja. Koek-, brownie- of granolabites breken we tot stukjes voor toppings of inclusies. Handig als je restpartijen of breuk een tweede leven wilt geven."
+    },
+    {
+      "vraag": "Hoe grof of fijn kan het?",
+      "antwoord": "Van grove brokken voor op ijs tot fijn kruim voor een taartbodem. Bij de proefcrunch leggen we de korrel vast."
+    },
+    {
+      "vraag": "Moet ik de koeken zelf aanleveren?",
+      "antwoord": "Dat spreken we per klant af. Je kunt je eigen koek of pretzel aanleveren, of we zoeken samen een leverancier."
+    },
+    {
+      "vraag": "Mag ik een bekende merkkoek laten crunchen?",
+      "antwoord": "Dat bespreken we vooraf. De koek moet dan correct op je etiket staan en je product mag niet lijken op dat merk zelf."
+    },
+    {
+      "vraag": "Kunnen jullie ook mengen of afvullen?",
+      "antwoord": "Ons vak is crunchen. Mengen en afvullen in kleine verpakkingen regelen we via vaste partners, dus je hebt één aanspreekpunt."
+    },
+    {
+      "vraag": "Wie koopt de zakken in?",
+      "antwoord": "Dat kunnen wij doen, maar we hebben liever dat je zelf gecertificeerde zakken inkoopt die geschikt zijn voor levensmiddelen, met de verklaring van je leverancier erbij. Dan weet je zeker dat je verpakking klopt en houd je zelf de regie over je voorraad en ontwerp. Lukt dat niet, dan regelen wij het."
+    },
+    {
+      "vraag": "Hoe lang duurt het tot de eerste levering?",
+      "antwoord": "Dat hangt af van je product en verpakking. Bij het eerste gesprek krijg je een planning."
+    },
+    {
+      "vraag": "Wat kost een proefcrunch?",
+      "antwoord": "Dat hoor je bij het eerste gesprek. Je weet vooraf wat het kost."
+    },
+    {
+      "vraag": "Leveren jullie ook in Duitsland en België?",
+      "antwoord": "Ja, we leveren op pallet door heel Nederland, België en Duitsland."
+    }
+  ],
+  "contact": {
+    "kop": "Vertel wat je wilt maken",
+    "tekst": "Laat je gegevens achter. Je hoort binnen twee werkdagen van ons.",
+    "velden": {
+      "naam": "Naam",
+      "email": "E-mail",
+      "idee": "Wat wil je maken?",
+      "idee_voorbeeld": "Bijvoorbeeld: grove pretzelcrunch voor ijssalons, 500 kilo per maand",
+      "aantal": "Hoeveel kilo denk je het eerste jaar te verkopen?",
+      "knop": "Verstuur aanvraag",
+      "mail": "Liever mailen?",
+      "zakken": "Wie koopt de verpakking in?",
+      "zakken_opties": [
+        "Ik koop zelf gecertificeerde zakken in",
+        "Ik wil dat jullie de zakken inkopen",
+        "Weet ik nog niet"
+      ]
+    }
+  },
+  "voet": "Gemaakt in Nederland."
+}

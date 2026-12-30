@@ -1,0 +1,162 @@
+{
+  "taal": "de",
+  "naam": "Crunch Brothers",
+  "domein": "crunchbrothers.nl",
+  "email": "info@crunchbrothers.nl",
+  "formulier_actie": "",
+  "seo": {
+    "titel": "Crunch Brothers: Kekse und Brezeln zerkleinern lassen",
+    "omschrijving": "Kekse, Brezeln, Kakaomasse, Toppings und Bites zerkleinern lassen, zu Stücken, Crunch oder Krümeln, in jeder Charge gleich. Für Eis, Desserts und Bäckerei. Auch kleine Startmengen."
+  },
+  "nav": {
+    "werkwijze": "Ablauf",
+    "vragen": "Fragen",
+    "contact": "Kontakt"
+  },
+  "hero": {
+    "kop": "Deine Marke.\nUnser Handwerk.",
+    "tekst": "Du hast eine Idee für ein Topping, ein Dessert oder einen Crunch, den man über sein Eis streut. Wir zerkleinern Kekse und Brezeln genau so grob oder fein, wie du willst, Charge für Charge in der gleichen Körnung. Crunch ist unser Handwerk.",
+    "knop": "Probe-Crunch anfragen",
+    "stempel": "Keks\nBrezel\nCrunch"
+  },
+  "voor_wie": {
+    "kop": "Für wen wir das machen",
+    "punten": [
+      {
+        "titel": "Du hast eine Topping-Idee",
+        "tekst": "Keksstreusel für Joghurt, Brezel-Crunch fürs Eis, eine Mischung für Käsekuchenböden. Du weißt, was du verkaufen willst."
+      },
+      {
+        "titel": "Du belieferst Gastronomie oder Handel",
+        "tekst": "Eisdielen, Bäckereien, Dessertläden oder der Supermarkt. Sie wollen bei jeder Lieferung den gleichen Crunch, und den bekommst du von uns."
+      },
+      {
+        "titel": "Du willst keine eigene Anlage",
+        "tekst": "Keine Maschinen kaufen, keine Halle mieten, kein Ärger mit Lebensmittelsicherheit. Das ist unser Job."
+      }
+    ]
+  },
+  "stappen": {
+    "kop": "So läuft es",
+    "lijst": [
+      {
+        "titel": "Kennenlernen",
+        "tekst": "Wir telefonieren oder du besuchst uns. Du erzählst, was du machen willst, für wen und wie viel du verkaufen möchtest."
+      },
+      {
+        "titel": "Probe-Crunch",
+        "tekst": "Wir zerkleinern deine Kekse oder Brezeln in der gewünschten Körnung, von groben Stücken bis zu feinen Krümeln. Du schaust und probierst, wir passen an, bis es passt."
+      },
+      {
+        "titel": "Verpackung",
+        "tekst": "Dein Crunch kommt als Schüttgut: Sack, Karton oder Big Bag. Soll er in kleine Beutel oder gemischt werden? Das regeln wir über feste Partner."
+      },
+      {
+        "titel": "Produktion",
+        "tekst": "Wir zerkleinern deine Charge und prüfen jede Charge auf Körnung, Farbe und Geschmack."
+      },
+      {
+        "titel": "Auf die Palette",
+        "tekst": "Zu deinem Lager, deinem Fulfillment-Partner oder direkt zum Kunden."
+      }
+    ]
+  },
+  "diensten": {
+    "kop": "So grob oder fein, wie du willst",
+    "lijst": [
+      {
+        "titel": "Stücke",
+        "tekst": "Grobe Keks- oder Brezelstücke, die man sieht und spürt. Für Eis, Bowls und Desserts."
+      },
+      {
+        "titel": "Crunch",
+        "tekst": "Mittelgroß, knusprig und gleichmäßig. Für Cookies, Schokolade, Eis oder als Topping."
+      },
+      {
+        "titel": "Krümel",
+        "tekst": "Fein gemahlen, für Tortenböden, Coatings und Panaden. Ohne Staub, ohne grobe Stücke."
+      }
+    ]
+  },
+  "start": {
+    "kop": "Klein anfangen ist okay",
+    "tekst": "Deine erste Charge muss keinen LKW füllen. Wir vereinbaren eine Mindestmenge, die zu deinem Start passt, und wachsen mit, wenn es läuft.",
+    "minimaal": "ab 50 Kilo pro Sorte",
+    "certificering": "Alles wird bei einem zertifizierten Produktionspartner hergestellt (FSSC 22000). Du musst also nicht selbst zertifiziert sein, um im Handel zu stehen."
+  },
+  "vragen_kop": "Was Gründer uns fragen",
+  "vragen": [
+    {
+      "vraag": "Was könnt ihr zerkleinern?",
+      "antwoord": "Kekse, Biskuits, Waffeln, Brezeln, Kakaomasse, Schokolade, Toppings und Bites. Kurz gesagt: alles, was trocken und bruchfähig ist und kleiner werden soll. Unsicher, ob dein Produkt passt? Schick uns einen Beutel, dann machen wir einen Probe-Crunch."
+    },
+    {
+      "vraag": "Könnt ihr Brezeln zerkleinern?",
+      "antwoord": "Ja. Wir zerkleinern Brezeln zu groben Stücken oder feinem Crunch, mit dem Salz dran. Beliebt in Eis, Schokolade, Cookies und als Topping auf Desserts."
+    },
+    {
+      "vraag": "Zerkleinert ihr auch Kakaomasse und Schokolade?",
+      "antwoord": "Ja. Wir brechen Blöcke aus Kakaomasse oder Schokolade zu Stücken oder Chunks, die sich leichter schmelzen, dosieren oder als Inclusion in Eis und Backwaren verarbeiten lassen."
+    },
+    {
+      "vraag": "Macht ihr Toppings für Eis und Desserts?",
+      "antwoord": "Ja. Von Keksstreuseln und Brezel-Crunch bis zu einer festen Körnung für Eisdielen und Dessertläden. Du wählst die Körnung, wir halten sie in jeder Charge gleich."
+    },
+    {
+      "vraag": "Könnt ihr Bites zerkleinern?",
+      "antwoord": "Ja. Keks-, Brownie- oder Granola-Bites zerkleinern wir zu Stücken für Toppings oder Inclusions. Praktisch, wenn du Restposten oder Bruch weiterverwenden willst."
+    },
+    {
+      "vraag": "Wie grob oder fein geht es?",
+      "antwoord": "Von groben Stücken fürs Eis bis zu feinen Krümeln für einen Tortenboden. Beim Probe-Crunch legen wir die Körnung fest."
+    },
+    {
+      "vraag": "Muss ich die Kekse selbst liefern?",
+      "antwoord": "Das vereinbaren wir pro Kunde. Du kannst deine eigenen Kekse oder Brezeln liefern, oder wir suchen gemeinsam einen Lieferanten."
+    },
+    {
+      "vraag": "Darf ich einen bekannten Markenkeks zerkleinern lassen?",
+      "antwoord": "Das besprechen wir vorher. Der Keks muss dann korrekt auf deinem Etikett stehen, und dein Produkt darf nicht wie die Marke selbst aussehen."
+    },
+    {
+      "vraag": "Könnt ihr auch mischen oder abfüllen?",
+      "antwoord": "Unser Handwerk ist das Zerkleinern. Mischen und Abfüllen in kleine Verpackungen regeln wir über feste Partner, du hast also einen Ansprechpartner."
+    },
+    {
+      "vraag": "Wer kauft die Beutel ein?",
+      "antwoord": "Das können wir übernehmen, aber am liebsten kaufst du selbst zertifizierte, lebensmittelgeeignete Beutel ein, mit der Erklärung deines Lieferanten. Dann ist deine Verpackung sicher in Ordnung und du behältst Bestand und Design selbst in der Hand. Klappt das nicht, übernehmen wir es."
+    },
+    {
+      "vraag": "Wie lange dauert es bis zur ersten Lieferung?",
+      "antwoord": "Das hängt von Produkt und Verpackung ab. Im ersten Gespräch bekommst du einen Zeitplan."
+    },
+    {
+      "vraag": "Was kostet ein Probe-Crunch?",
+      "antwoord": "Das besprechen wir im ersten Gespräch. Du weißt vorher, was es kostet."
+    },
+    {
+      "vraag": "Liefert ihr nach Deutschland?",
+      "antwoord": "Ja, wir liefern auf Paletten in die Niederlande, nach Belgien und Deutschland."
+    }
+  ],
+  "contact": {
+    "kop": "Erzähl uns, was du machen willst",
+    "tekst": "Hinterlass deine Daten. Du hörst innerhalb von zwei Werktagen von uns.",
+    "velden": {
+      "naam": "Name",
+      "email": "E-Mail",
+      "idee": "Was willst du herstellen?",
+      "idee_voorbeeld": "Zum Beispiel: grober Brezel-Crunch für Eisdielen, 500 Kilo pro Monat",
+      "aantal": "Wie viele Kilo willst du im ersten Jahr verkaufen?",
+      "knop": "Anfrage senden",
+      "mail": "Lieber per E-Mail?",
+      "zakken": "Wer kauft die Verpackung ein?",
+      "zakken_opties": [
+        "Ich kaufe selbst zertifizierte Beutel ein",
+        "Ich möchte, dass ihr die Beutel einkauft",
+        "Weiß ich noch nicht"
+      ]
+    }
+  },
+  "voet": "Hergestellt in den Niederlanden."
+}

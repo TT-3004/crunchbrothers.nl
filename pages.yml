@@ -1,0 +1,113 @@
+# Bewerkscherm voor Pages CMS (app.pagescms.org)
+# Nederlandse en Duitse teksten hebben dezelfde velden.
+content:
+  - name: nl
+    label: Teksten Nederlands
+    type: file
+    path: content/nl.json
+    format: json
+    fields: &velden
+      - { name: taal, label: Taalcode (niet wijzigen), type: string }
+      - name: nav
+        label: Menu
+        type: object
+        fields:
+          - { name: werkwijze, label: Werkwijze, type: string }
+          - { name: vragen, label: Vragen, type: string }
+          - { name: contact, label: Contactknop, type: string }
+      - { name: naam, label: Bedrijfsnaam, type: string }
+      - { name: domein, label: Domein, type: string }
+      - { name: email, label: E-mailadres, type: string }
+      - { name: formulier_actie, label: "Formulier-adres (bijv. Formspree), leeg = mail", type: string }
+      - name: seo
+        label: Zoekmachines
+        type: object
+        fields:
+          - { name: titel, label: Titel in Google, type: string }
+          - { name: omschrijving, label: Omschrijving in Google, type: text }
+      - name: hero
+        label: Bovenaan
+        type: object
+        fields:
+          - { name: kop, label: Grote kop, type: text }
+          - { name: tekst, label: Tekst, type: text }
+          - { name: knop, label: Knoptekst, type: string }
+          - { name: stempel, label: Tekst op de zak (per regel), type: text }
+      - name: voor_wie
+        label: Voor wie
+        type: object
+        fields:
+          - { name: kop, label: Kop, type: string }
+          - name: punten
+            label: Punten
+            type: object
+            list: true
+            fields:
+              - { name: titel, label: Titel, type: string }
+              - { name: tekst, label: Tekst, type: text }
+      - name: stappen
+        label: Werkwijze
+        type: object
+        fields:
+          - { name: kop, label: Kop, type: string }
+          - name: lijst
+            label: Stappen
+            type: object
+            list: true
+            fields:
+              - { name: titel, label: Titel, type: string }
+              - { name: tekst, label: Tekst, type: text }
+      - name: diensten
+        label: Diensten
+        type: object
+        fields:
+          - { name: kop, label: Kop, type: string }
+          - name: lijst
+            label: Diensten
+            type: object
+            list: true
+            fields:
+              - { name: titel, label: Titel, type: string }
+              - { name: tekst, label: Tekst, type: text }
+      - name: start
+        label: Klein beginnen
+        type: object
+        fields:
+          - { name: kop, label: Kop, type: string }
+          - { name: tekst, label: Tekst, type: text }
+          - { name: minimaal, label: Minimale afname, type: string }
+          - { name: certificering, label: Certificering, type: text }
+      - { name: vragen_kop, label: Kop vragen, type: string }
+      - { name: voet, label: Tekst onderaan, type: string }
+      - name: vragen
+        label: Veelgestelde vragen
+        type: object
+        list: true
+        fields:
+          - { name: vraag, label: Vraag, type: string }
+          - { name: antwoord, label: Antwoord, type: text }
+      - name: contact
+        label: Contact
+        type: object
+        fields:
+          - { name: kop, label: Kop, type: string }
+          - { name: tekst, label: Tekst, type: text }
+          - name: velden
+            label: Formulier
+            type: object
+            fields:
+              - { name: naam, label: Naam, type: string }
+              - { name: email, label: E-mail, type: string }
+              - { name: idee, label: Vraag idee, type: string }
+              - { name: idee_voorbeeld, label: Voorbeeldtekst, type: string }
+              - { name: aantal, label: Vraag aantal, type: string }
+              - { name: zakken, label: Vraag verpakking, type: string }
+              - { name: zakken_opties, label: Keuzes verpakking, type: string, list: true }
+              - { name: knop, label: Knop, type: string }
+              - { name: mail, label: Tekst voor mailadres, type: string }
+  - name: de
+    label: Teksten Duits
+    type: file
+    path: content/de.json
+    format: json
+    fields: *velden
