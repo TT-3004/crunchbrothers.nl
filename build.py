@@ -189,11 +189,24 @@ def pagina(s, alle):
 """
 
 
+def vind(naam, map_):
+    """Zoekt een bestand in de submap, of los in de hoofdmap (als de mappen bij het uploaden zijn weggevallen)."""
+    for p in (ROOT / map_ / naam, ROOT / naam):
+        if p.exists():
+            return p
+    raise SystemExit(f"Bestand niet gevonden: {map_}/{naam}")
+
+
 def build():
-    alle = {t: json.loads((ROOT / f"content/{t}.json").read_text(encoding="utf-8")) for t in TALEN}
+    alle = {t: json.loads(vind(f"{t}.json", "content").read_text(encoding="utf-8")) for t in TALEN}
     if OUT.exists():
         shutil.rmtree(OUT)
-    shutil.copytree(ROOT / "static", OUT)
+    OUT.mkdir()
+    if (ROOT / "static").is_dir():
+        shutil.copytree(ROOT / "static", OUT, dirs_exist_ok=True)
+    else:
+        for naam in ("style.css", "favicon.svg"):
+            shutil.copy(vind(naam, "static"), OUT / naam)
     for t, pad in TALEN.items():
         doel = OUT / pad.strip("/") / "index.html"
         doel.parent.mkdir(parents=True, exist_ok=True)
