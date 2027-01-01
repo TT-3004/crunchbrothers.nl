@@ -88,3 +88,20 @@ fieldset { border: 2px solid var(--lijn); border-radius: 6px; padding: .9rem 1re
 legend { font-weight: 600; padding: 0 .3rem; }
 label.keuze { display: flex; gap: .6rem; align-items: center; font-weight: 400; min-height: 32px; }
 label.keuze input { width: 20px; height: 20px; accent-color: var(--weide); }
+
+/* Productkaarten en productpagina's */
+.kaarten { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 17rem), 1fr)); gap: 1.25rem; }
+.kaarten a { display: flex; flex-direction: column; height: 100%; padding: 1.25rem 1.25rem 1.1rem; border: 2px solid var(--lijn); border-radius: 6px; text-decoration: none; color: var(--klei); background: var(--wit); }
+.kaarten a:hover { border-color: var(--weide); }
+.kaarten h3 { font-family: var(--kop); font-weight: 400; font-size: 1.3rem; }
+.kaarten p { flex: 1; margin-bottom: .75rem; }
+.kaarten .meer { color: var(--rood); font-weight: 700; }
+.product-hero { grid-template-columns: minmax(0, 1fr); padding-bottom: clamp(2.5rem, 6vw, 4.5rem); }
+.product-hero .hero-tekst { padding-bottom: 0; max-width: 48rem; }
+.product-hero h1 { font-size: clamp(2.4rem, 6vw, 4.5rem); }
+.kruimel { font-size: 1rem; margin-bottom: 1rem; }
+.vinkjes { list-style: none; padding: 0; margin: 0; display: grid; gap: .75rem; max-width: 46rem; }
+.vinkjes li { padding-left: 2rem; position: relative; }
+.vinkjes li::before { content: ""; position: absolute; left: 0; top: .45em; width: 1rem; height: .55rem; border-left: 3px solid var(--weide); border-bottom: 3px solid var(--weide); transform: rotate(-45deg); }
+.voet-links { display: flex; flex-wrap: wrap; gap: .5rem 1.25rem; flex-basis: 100%; order: 5; }
+.voet-links a { color: var(--hooi-licht); font-size: .95rem; }

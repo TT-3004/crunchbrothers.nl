@@ -5,8 +5,8 @@
   "email": "info@crunchbrothers.nl",
   "formulier_actie": "https://formspree.io/f/mzegwqle",
   "seo": {
-    "titel": "Crunch Brothers: koek en pretzel laten crunchen",
-    "omschrijving": "Koek, pretzel, cacaomassa, toppings en bites laten crunchen tot brokken, crunch of kruim, met elke batch dezelfde korrel. Voor ijs, desserts en bakkerij. Ook kleine eerste oplages."
+    "titel": "Koekkruim en pretzelstukjes op maat | Crunch Brothers",
+    "omschrijving": "Koek, pretzel, speculoos, cacaomassa en bites laten crunchen tot brokken, crunch of kruim. Koekkruim en pretzelstukjes in bulk voor ijs, desserts en bakkerij, vanaf 50 kilo."
   },
   "nav": {
     "werkwijze": "Hoe het gaat",
@@ -158,5 +158,229 @@
       ]
     }
   },
-  "voet": "Gemaakt in Nederland."
+  "voet": "Gemaakt in Nederland.",
+  "producten_kop": "Wat we crunchen",
+  "producten_meer": "Lees meer",
+  "andere_producten": "Wat we nog meer crunchen",
+  "terug": "Terug naar de homepagina",
+  "toepassing_kop": "Waar het voor gebruikt wordt",
+  "korrel_kop": "Welke korrel",
+  "product_vragen_kop": "Vragen",
+  "producten": [
+    {
+      "id": "pretzel",
+      "slug": "pretzel-crunch",
+      "kaart": "Pretzelstukjes en pretzelcrunch, grof of fijn, met het zout eraan.",
+      "seo_titel": "Pretzel crunch en pretzelstukjes in bulk | Crunch Brothers",
+      "seo_omschrijving": "Pretzelstukjes en pretzel crunch laten maken voor ijs, chocolade, cookies en toppings. Grof of fijn, elke batch dezelfde korrel. Groothandel in bulk vanaf 50 kilo.",
+      "kop": "Pretzel crunch en pretzelstukjes",
+      "intro": "Zout en krokant: pretzel is een van de populairste crunches voor ijs, chocolade en desserts. Wij breken pretzels tot de stukjes die jij nodig hebt, van grove brokken tot fijne crunch, en leveren ze in bulk.",
+      "toepassingen": [
+        "Pretzelstukjes als topping op ijs, bowls en desserts",
+        "Inclusies in chocolade, repen en cookies",
+        "Salted caramel- en sweet & salty-producten",
+        "Garnering voor ijssalons, lunchrooms en dessertzaken"
+      ],
+      "korrels": [
+        {
+          "titel": "Grof",
+          "tekst": "Herkenbare stukken pretzel, voor bovenop ijs en desserts."
+        },
+        {
+          "titel": "Middel",
+          "tekst": "Voor in chocolade, repen en cookies."
+        },
+        {
+          "titel": "Fijn",
+          "tekst": "Voor mengsels, coatings en bodems."
+        }
+      ],
+      "vragen": [
+        {
+          "vraag": "Kunnen jullie pretzelstukjes in bulk leveren?",
+          "antwoord": "Ja. We leveren pretzel crunch in zak, doos of big bag, vanaf 50 kilo per soort."
+        },
+        {
+          "vraag": "Blijft het zout eraan?",
+          "antwoord": "Ja, het zout blijft gewoon aan de pretzel. Wil je minder zout, dan bespreken we welke pretzel je het best kunt gebruiken."
+        },
+        {
+          "vraag": "Kan ik mijn eigen pretzels aanleveren?",
+          "antwoord": "Ja. Je levert je eigen pretzels aan, of we zoeken samen een leverancier."
+        }
+      ]
+    },
+    {
+      "id": "koek",
+      "slug": "koekkruim",
+      "kaart": "Koekkruim, koekcrumble en speculoos crumble in bulk, van grof tot fijn.",
+      "seo_titel": "Koekkruim en koekcrumble in bulk op maat | Crunch Brothers",
+      "seo_omschrijving": "Koekkruim, koekcrumble en speculoos crumble laten maken van jouw koek of biscuit. Voor ijs, desserts, taartbodems en bakkerij. Groothandel in bulk vanaf 50 kilo.",
+      "kop": "Koekkruim, koekcrumble en speculoos crumble",
+      "intro": "Van jouw koek, biscuit of speculoos maken we kruim in precies de grofheid die je zoekt. Voor over ijs en yoghurt, in desserts of als bodem voor cheesecake, in bulk en elke batch hetzelfde.",
+      "toepassingen": [
+        "Koekcrumble als topping op ijs, yoghurt en desserts",
+        "Speculoos crumble en speculaaskruim voor bakkerij en horeca",
+        "Kruim voor cheesecake- en taartbodems",
+        "Inclusies in ijs, chocolade en cookies"
+      ],
+      "korrels": [
+        {
+          "titel": "Brokken",
+          "tekst": "Grote stukken koek die je ziet, voor bovenop desserts."
+        },
+        {
+          "titel": "Crumble",
+          "tekst": "Middelgroot en gelijkmatig, de klassieke topping."
+        },
+        {
+          "titel": "Kruim",
+          "tekst": "Fijn gemalen, voor taartbodems en coatings."
+        }
+      ],
+      "vragen": [
+        {
+          "vraag": "Welke koeken kunnen jullie tot kruim maken?",
+          "antwoord": "Bijna elke droge koek: biscuit, speculoos, zandkoek, chocoladekoek, wafel of digestive. Twijfel je, stuur dan een zak op voor een proefcrunch."
+        },
+        {
+          "vraag": "Kan ik koekkruim in grootverpakking bestellen?",
+          "antwoord": "Ja. We leveren in zak, doos of big bag, vanaf 50 kilo per soort."
+        },
+        {
+          "vraag": "Mag een bekende merkkoek tot crumble worden gemaakt?",
+          "antwoord": "Dat bespreken we vooraf. De koek moet correct op je etiket staan en je product mag niet lijken op dat merk zelf."
+        }
+      ]
+    },
+    {
+      "id": "cacao",
+      "slug": "cacaomassa-breken",
+      "kaart": "Blokken cacaomassa en chocolade gebroken tot stukjes en chunks.",
+      "seo_titel": "Cacaomassa en chocolade breken tot chunks | Crunch Brothers",
+      "seo_omschrijving": "Blokken cacaomassa of chocolade laten breken tot stukjes en chunks, die makkelijker smelten, doseren en verwerken. Voor ijs, bakkerij en chocolade, vanaf 50 kilo.",
+      "kop": "Cacaomassa en chocolade breken",
+      "intro": "Grote blokken cacaomassa of chocolade zijn lastig te verwerken. Wij breken ze tot stukjes of chunks die sneller smelten, makkelijker te doseren zijn en direct in je productie kunnen.",
+      "toepassingen": [
+        "Cacaomassa in stukjes om sneller te smelten",
+        "Chocoladechunks als inclusie in ijs, cookies en brood",
+        "Makkelijker doseren in kleine batches",
+        "Breuk en restpartijen chocolade opnieuw inzetbaar maken"
+      ],
+      "korrels": [
+        {
+          "titel": "Chunks",
+          "tekst": "Grote stukken, voor in cookies en ijs."
+        },
+        {
+          "titel": "Stukjes",
+          "tekst": "Middelgroot, makkelijk te doseren en te smelten."
+        },
+        {
+          "titel": "Fijn",
+          "tekst": "Voor mengsels en snel smelten."
+        }
+      ],
+      "vragen": [
+        {
+          "vraag": "Kunnen jullie blokken cacaomassa breken?",
+          "antwoord": "Ja. We breken blokken cacaomassa of chocolade tot de grootte die jij nodig hebt."
+        },
+        {
+          "vraag": "Waarom cacaomassa in stukjes?",
+          "antwoord": "Stukjes smelten sneller en gelijkmatiger, en je doseert ze makkelijker dan hele blokken."
+        },
+        {
+          "vraag": "Hoe zit het met allergenen?",
+          "antwoord": "We werken ook met koek en pretzel. Bespreek vooraf welke allergenen voor jouw product belangrijk zijn, dan spreken we af hoe we daarmee omgaan."
+        }
+      ]
+    },
+    {
+      "id": "toppings",
+      "slug": "toppings-voor-ijs",
+      "kaart": "Toppings en inclusies voor ijssalons, dessertzaken en bakkerijen.",
+      "seo_titel": "Toppings en inclusies voor ijs en desserts | Crunch Brothers",
+      "seo_omschrijving": "Crunch toppings en inclusies voor ijs, desserts en bakkerij: koekkruim, pretzelcrunch en chocoladechunks op maat. Elke batch dezelfde korrel, in bulk vanaf 50 kilo.",
+      "kop": "Toppings en inclusies voor ijs en desserts",
+      "intro": "Een goede topping maakt het verschil op ijs en desserts. Wij maken crunch toppings en inclusies van koek, pretzel of chocolade, in een vaste korrel, zodat elke bak en elke beker er hetzelfde uitziet.",
+      "toepassingen": [
+        "Toppings voor ijssalons en softijs",
+        "Inclusies die door het ijs worden gedraaid",
+        "Garnering voor desserts, bowls en yoghurt",
+        "Eigen toppinglijn onder je eigen merk"
+      ],
+      "korrels": [
+        {
+          "titel": "Topping",
+          "tekst": "Zichtbaar en krokant, voor bovenop."
+        },
+        {
+          "titel": "Inclusie",
+          "tekst": "Klein genoeg om door het ijs te draaien."
+        },
+        {
+          "titel": "Strooi",
+          "tekst": "Fijn, voor een gelijkmatige laag."
+        }
+      ],
+      "vragen": [
+        {
+          "vraag": "Maken jullie toppings voor ijssalons?",
+          "antwoord": "Ja. We maken toppings van koek, pretzel of chocolade in een vaste korrel, geleverd in bulk of via partners in kleinere verpakking."
+        },
+        {
+          "vraag": "Blijft de crunch knapperig in het ijs?",
+          "antwoord": "Dat hangt af van het product en hoe je het verwerkt. Bij de proefcrunch kijken we samen welke korrel het best werkt."
+        },
+        {
+          "vraag": "Kan ik een eigen toppinglijn beginnen?",
+          "antwoord": "Ja. Jij bedenkt de smaken en het merk, wij crunchen en regelen met partners het mengen en afvullen."
+        }
+      ]
+    },
+    {
+      "id": "bites",
+      "slug": "bites-breken",
+      "kaart": "Koek-, brownie- en granolabites gebroken tot stukjes, ook voor breuk en restpartijen.",
+      "seo_titel": "Bites en breuk breken tot toppings | Crunch Brothers",
+      "seo_omschrijving": "Koek-, brownie- of granolabites laten breken tot stukjes voor toppings en inclusies. Ook om breuk en restpartijen een tweede leven te geven. Vanaf 50 kilo.",
+      "kop": "Bites en breuk breken",
+      "intro": "Bites van koek, brownie of granola zijn prima te breken tot stukjes voor toppings en inclusies. Ook breuk en restpartijen die niet meer als los product verkocht worden, krijgen zo een tweede leven.",
+      "toepassingen": [
+        "Brownie- en koekbites als inclusie in ijs",
+        "Granolabites als topping op yoghurt en bowls",
+        "Breuk en restpartijen verwerken in plaats van weggooien",
+        "Eigen mix van bites onder je eigen merk"
+      ],
+      "korrels": [
+        {
+          "titel": "Stukken",
+          "tekst": "Grof, voor bovenop."
+        },
+        {
+          "titel": "Crunch",
+          "tekst": "Middel, voor door het product."
+        },
+        {
+          "titel": "Kruim",
+          "tekst": "Fijn, voor bodems en coatings."
+        }
+      ],
+      "vragen": [
+        {
+          "vraag": "Kunnen jullie breuk of restpartijen verwerken?",
+          "antwoord": "Ja, als het product droog en breekbaar is. We bekijken eerst samen of de partij geschikt is."
+        },
+        {
+          "vraag": "Welke bites kunnen worden gebroken?",
+          "antwoord": "Onder meer koek-, brownie- en granolabites. Stuur een zak op voor een proefcrunch als je twijfelt."
+        },
+        {
+          "vraag": "Wat is de minimale afname?",
+          "antwoord": "Vanaf 50 kilo per soort."
+        }
+      ]
+    }
+  ]
 }

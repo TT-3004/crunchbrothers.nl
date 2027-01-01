@@ -5,8 +5,8 @@
   "email": "info@crunchbrothers.nl",
   "formulier_actie": "https://formspree.io/f/mzegwqle",
   "seo": {
-    "titel": "Crunch Brothers: Kekse und Brezeln zerkleinern lassen",
-    "omschrijving": "Kekse, Brezeln, Kakaomasse, Toppings und Bites zerkleinern lassen, zu Stücken, Crunch oder Krümeln, in jeder Charge gleich. Für Eis, Desserts und Bäckerei. Auch kleine Startmengen."
+    "titel": "Keksstreusel und Brezelstücke nach Maß | Crunch Brothers",
+    "omschrijving": "Kekse, Brezeln, Spekulatius, Kakaomasse und Bites zerkleinern lassen: Stücke, Crunch oder Krümel. Keksstreusel und Brezelstücke als Großgebinde für Eis, Desserts und Bäckerei, ab 50 Kilo."
   },
   "nav": {
     "werkwijze": "Ablauf",
@@ -158,5 +158,229 @@
       ]
     }
   },
-  "voet": "Hergestellt in den Niederlanden."
+  "voet": "Hergestellt in den Niederlanden.",
+  "producten_kop": "Was wir zerkleinern",
+  "producten_meer": "Mehr erfahren",
+  "andere_producten": "Was wir noch zerkleinern",
+  "terug": "Zurück zur Startseite",
+  "toepassing_kop": "Wofür es verwendet wird",
+  "korrel_kop": "Welche Körnung",
+  "product_vragen_kop": "Fragen",
+  "producten": [
+    {
+      "id": "pretzel",
+      "slug": "brezel-crunch",
+      "kaart": "Brezelstücke und Brezel-Crunch, grob oder fein, mit Salz.",
+      "seo_titel": "Brezel-Crunch und Brezelstücke als Großgebinde | Crunch Brothers",
+      "seo_omschrijving": "Brezelstücke und Brezel-Crunch herstellen lassen, für Eis, Schokolade, Cookies und Toppings. Grob oder fein, in jeder Charge gleich. Großgebinde ab 50 Kilo.",
+      "kop": "Brezel-Crunch und Brezelstücke",
+      "intro": "Salzig und knusprig: Brezel gehört zu den beliebtesten Crunches für Eis, Schokolade und Desserts. Wir zerkleinern Brezeln zu genau den Stücken, die du brauchst, von groben Stücken bis zu feinem Crunch, und liefern als Großgebinde.",
+      "toepassingen": [
+        "Brezelstücke als Topping auf Eis, Bowls und Desserts",
+        "Inclusions in Schokolade, Riegeln und Cookies",
+        "Salted-Caramel- und Sweet-&-Salty-Produkte",
+        "Garnitur für Eisdielen, Cafés und Dessertläden"
+      ],
+      "korrels": [
+        {
+          "titel": "Grob",
+          "tekst": "Erkennbare Brezelstücke, für oben auf Eis und Desserts."
+        },
+        {
+          "titel": "Mittel",
+          "tekst": "Für Schokolade, Riegel und Cookies."
+        },
+        {
+          "titel": "Fein",
+          "tekst": "Für Mischungen, Coatings und Böden."
+        }
+      ],
+      "vragen": [
+        {
+          "vraag": "Liefert ihr Brezelstücke als Großgebinde?",
+          "antwoord": "Ja. Wir liefern Brezel-Crunch in Sack, Karton oder Big Bag, ab 50 Kilo pro Sorte."
+        },
+        {
+          "vraag": "Bleibt das Salz dran?",
+          "antwoord": "Ja, das Salz bleibt an der Brezel. Willst du weniger Salz, besprechen wir, welche Brezel am besten passt."
+        },
+        {
+          "vraag": "Kann ich eigene Brezeln liefern?",
+          "antwoord": "Ja. Du lieferst deine eigenen Brezeln, oder wir suchen gemeinsam einen Lieferanten."
+        }
+      ]
+    },
+    {
+      "id": "koek",
+      "slug": "keksstreusel",
+      "kaart": "Keksstreusel, Keks-Crumble und Spekulatius-Crumble als Großgebinde.",
+      "seo_titel": "Keksstreusel und Keks-Crumble nach Maß | Crunch Brothers",
+      "seo_omschrijving": "Keksstreusel, Keks-Crumble und Spekulatius-Crumble aus deinem Keks herstellen lassen. Für Eis, Desserts, Tortenböden und Bäckerei. Großgebinde ab 50 Kilo.",
+      "kop": "Keksstreusel, Keks-Crumble und Spekulatius-Crumble",
+      "intro": "Aus deinem Keks, Biskuit oder Spekulatius machen wir Streusel in genau der Körnung, die du suchst. Für Eis und Joghurt, für Desserts oder als Boden für Käsekuchen, als Großgebinde und in jeder Charge gleich.",
+      "toepassingen": [
+        "Keks-Crumble als Topping auf Eis, Joghurt und Desserts",
+        "Spekulatius-Crumble für Bäckerei und Gastronomie",
+        "Krümel für Käsekuchen- und Tortenböden",
+        "Inclusions in Eis, Schokolade und Cookies"
+      ],
+      "korrels": [
+        {
+          "titel": "Stücke",
+          "tekst": "Große Keksstücke, für oben auf Desserts."
+        },
+        {
+          "titel": "Crumble",
+          "tekst": "Mittelgroß und gleichmäßig, das klassische Topping."
+        },
+        {
+          "titel": "Krümel",
+          "tekst": "Fein gemahlen, für Tortenböden und Coatings."
+        }
+      ],
+      "vragen": [
+        {
+          "vraag": "Welche Kekse könnt ihr zu Streuseln verarbeiten?",
+          "antwoord": "Fast jeden trockenen Keks: Biskuit, Spekulatius, Mürbegebäck, Schokokeks, Waffel oder Digestive. Im Zweifel schick uns einen Beutel für einen Probe-Crunch."
+        },
+        {
+          "vraag": "Kann ich Keksstreusel im Großgebinde bestellen?",
+          "antwoord": "Ja. Wir liefern in Sack, Karton oder Big Bag, ab 50 Kilo pro Sorte."
+        },
+        {
+          "vraag": "Darf ein bekannter Markenkeks zu Crumble verarbeitet werden?",
+          "antwoord": "Das besprechen wir vorher. Der Keks muss korrekt auf deinem Etikett stehen, und dein Produkt darf nicht wie die Marke selbst aussehen."
+        }
+      ]
+    },
+    {
+      "id": "cacao",
+      "slug": "kakaomasse-zerkleinern",
+      "kaart": "Blöcke aus Kakaomasse und Schokolade zu Stücken und Chunks zerkleinert.",
+      "seo_titel": "Kakaomasse und Schokolade zerkleinern | Crunch Brothers",
+      "seo_omschrijving": "Blöcke aus Kakaomasse oder Schokolade zu Stücken und Chunks zerkleinern lassen, die sich leichter schmelzen, dosieren und verarbeiten lassen. Ab 50 Kilo.",
+      "kop": "Kakaomasse und Schokolade zerkleinern",
+      "intro": "Große Blöcke aus Kakaomasse oder Schokolade sind schwer zu verarbeiten. Wir brechen sie zu Stücken oder Chunks, die schneller schmelzen, sich leichter dosieren lassen und direkt in deine Produktion gehen.",
+      "toepassingen": [
+        "Kakaomasse in Stücken zum schnelleren Schmelzen",
+        "Schokoladen-Chunks als Inclusion in Eis, Cookies und Brot",
+        "Leichter dosieren in kleinen Chargen",
+        "Schokoladenbruch und Restposten wieder einsetzbar machen"
+      ],
+      "korrels": [
+        {
+          "titel": "Chunks",
+          "tekst": "Große Stücke, für Cookies und Eis."
+        },
+        {
+          "titel": "Stücke",
+          "tekst": "Mittelgroß, leicht zu dosieren und zu schmelzen."
+        },
+        {
+          "titel": "Fein",
+          "tekst": "Für Mischungen und schnelles Schmelzen."
+        }
+      ],
+      "vragen": [
+        {
+          "vraag": "Könnt ihr Blöcke aus Kakaomasse zerkleinern?",
+          "antwoord": "Ja. Wir brechen Blöcke aus Kakaomasse oder Schokolade in die Größe, die du brauchst."
+        },
+        {
+          "vraag": "Warum Kakaomasse in Stücken?",
+          "antwoord": "Stücke schmelzen schneller und gleichmäßiger und lassen sich leichter dosieren als ganze Blöcke."
+        },
+        {
+          "vraag": "Wie sieht es mit Allergenen aus?",
+          "antwoord": "Wir arbeiten auch mit Keks und Brezel. Besprich vorher, welche Allergene für dein Produkt wichtig sind, dann vereinbaren wir, wie wir damit umgehen."
+        }
+      ]
+    },
+    {
+      "id": "toppings",
+      "slug": "toppings-fuer-eis",
+      "kaart": "Toppings und Inclusions für Eisdielen, Dessertläden und Bäckereien.",
+      "seo_titel": "Toppings und Inclusions für Eis und Desserts | Crunch Brothers",
+      "seo_omschrijving": "Crunch-Toppings und Inclusions für Eis, Desserts und Bäckerei: Keksstreusel, Brezel-Crunch und Schokoladen-Chunks nach Maß. In jeder Charge gleich, ab 50 Kilo.",
+      "kop": "Toppings und Inclusions für Eis und Desserts",
+      "intro": "Ein gutes Topping macht den Unterschied bei Eis und Desserts. Wir machen Crunch-Toppings und Inclusions aus Keks, Brezel oder Schokolade in fester Körnung, damit jede Schale und jeder Becher gleich aussieht.",
+      "toepassingen": [
+        "Toppings für Eisdielen und Softeis",
+        "Inclusions, die ins Eis gerührt werden",
+        "Garnitur für Desserts, Bowls und Joghurt",
+        "Eigene Topping-Linie unter eigener Marke"
+      ],
+      "korrels": [
+        {
+          "titel": "Topping",
+          "tekst": "Sichtbar und knusprig, für oben drauf."
+        },
+        {
+          "titel": "Inclusion",
+          "tekst": "Klein genug, um ins Eis gerührt zu werden."
+        },
+        {
+          "titel": "Streusel",
+          "tekst": "Fein, für eine gleichmäßige Schicht."
+        }
+      ],
+      "vragen": [
+        {
+          "vraag": "Macht ihr Toppings für Eisdielen?",
+          "antwoord": "Ja. Wir machen Toppings aus Keks, Brezel oder Schokolade in fester Körnung, als Großgebinde oder über Partner in kleineren Verpackungen."
+        },
+        {
+          "vraag": "Bleibt der Crunch im Eis knusprig?",
+          "antwoord": "Das hängt vom Produkt und der Verarbeitung ab. Beim Probe-Crunch schauen wir gemeinsam, welche Körnung am besten passt."
+        },
+        {
+          "vraag": "Kann ich eine eigene Topping-Linie starten?",
+          "antwoord": "Ja. Du entwickelst Sorten und Marke, wir zerkleinern und organisieren mit Partnern das Mischen und Abfüllen."
+        }
+      ]
+    },
+    {
+      "id": "bites",
+      "slug": "bites-zerkleinern",
+      "kaart": "Keks-, Brownie- und Granola-Bites zerkleinert, auch Bruch und Restposten.",
+      "seo_titel": "Bites und Bruch zu Toppings zerkleinern | Crunch Brothers",
+      "seo_omschrijving": "Keks-, Brownie- oder Granola-Bites zu Stücken für Toppings und Inclusions zerkleinern lassen. Auch um Bruch und Restposten weiterzuverwenden. Ab 50 Kilo.",
+      "kop": "Bites und Bruch zerkleinern",
+      "intro": "Bites aus Keks, Brownie oder Granola lassen sich gut zu Stücken für Toppings und Inclusions zerkleinern. Auch Bruch und Restposten, die nicht mehr als eigenes Produkt verkauft werden, bekommen so ein zweites Leben.",
+      "toepassingen": [
+        "Brownie- und Keks-Bites als Inclusion in Eis",
+        "Granola-Bites als Topping auf Joghurt und Bowls",
+        "Bruch und Restposten verarbeiten statt wegwerfen",
+        "Eigene Bites-Mischung unter eigener Marke"
+      ],
+      "korrels": [
+        {
+          "titel": "Stücke",
+          "tekst": "Grob, für oben drauf."
+        },
+        {
+          "titel": "Crunch",
+          "tekst": "Mittel, zum Einrühren."
+        },
+        {
+          "titel": "Krümel",
+          "tekst": "Fein, für Böden und Coatings."
+        }
+      ],
+      "vragen": [
+        {
+          "vraag": "Könnt ihr Bruch oder Restposten verarbeiten?",
+          "antwoord": "Ja, wenn das Produkt trocken und bruchfähig ist. Wir prüfen vorher gemeinsam, ob die Partie geeignet ist."
+        },
+        {
+          "vraag": "Welche Bites lassen sich zerkleinern?",
+          "antwoord": "Unter anderem Keks-, Brownie- und Granola-Bites. Schick uns im Zweifel einen Beutel für einen Probe-Crunch."
+        },
+        {
+          "vraag": "Was ist die Mindestmenge?",
+          "antwoord": "Ab 50 Kilo pro Sorte."
+        }
+      ]
+    }
+  ]
 }
